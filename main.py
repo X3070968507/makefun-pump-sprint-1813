@@ -23,9 +23,9 @@ MIN_BUY = SOL * 12 // 1000      # 0.012 SOL floor (above 0.01 round-trip bar)
 MIN_REAL = SOL                  # need >= 1 SOL real reserves before buying
 MIN_TRADES = 4
 MOMENTUM = 1.08                 # price at least 8% over first observation
-TAKE_PROFIT = 1.35
+TAKE_PROFIT = 1.30
 STOP = 0.82
-MAX_HOLD_SLOTS = 900
+MAX_HOLD_SLOTS = 750
 SLIPPAGE_BPS = 3000
 
 first_price = {}
